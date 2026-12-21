@@ -1,0 +1,6 @@
+.venv/
+__pycache__/
+raw/
+data/
+*.cache
+runs/adapt/weights/
